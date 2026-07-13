@@ -36,10 +36,6 @@
 
 ## 📸 Screenshots (Tampilan Aplikasi)
 
-> [!TIP]
-> **Cara Menambahkan Screenshot:** 
-> Silakan tangkap layar aplikasi di HP lo, buat folder `assets/screenshots/` di repositori ini, lalu simpan file gambar lo ke folder tersebut dengan nama yang sesuai di bawah ini agar otomatis tampil di halaman GitHub lo!
-
 | Dashboard | Financial Vault | Strict Pomodoro | Meal Planner |
 | :---: | :---: | :---: | :---: |
 | ![Dashboard](assets/screenshots/dashboard.jpeg) | ![Vault](assets/screenshots/vault.jpeg) | ![Pomodoro](assets/screenshots/pomodoro.jpeg) | ![Meal Planner](assets/screenshots/meal.jpeg) |
