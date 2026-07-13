@@ -74,24 +74,34 @@ graph TD
 
 ---
 
-## 🚀 Getting Started & Installation (Panduan Instalasi)
+## 🚀 Download & Installation (Panduan Instalasi)
 
-### Prerequisites (Prasyarat)
+### 📥 Direct Installation (Instalasi Langsung)
+Bagi pengguna umum yang ingin langsung mencoba aplikasi tanpa perlu mengompilasi kode, Anda dapat langsung mengunduh file APK siap pasang:
+1. Pergi ke halaman [GitHub Releases](https://github.com/Libra2694/libra-shield/releases) proyek ini.
+2. Unduh file **`libra_shield.apk`** versi terbaru.
+3. Buka file APK tersebut di HP Android Anda dan ikuti petunjuk instalasi.
+
+---
+
+### 💻 Development Setup (Build dari Kode Sumber)
+Bagi developer yang ingin berkontribusi, memodifikasi, atau menjalankan aplikasi dalam mode debugging:
+
+#### Prerequisites (Prasyarat)
 *   Flutter SDK (^3.11.5)
 *   Android SDK & JDK 17
-*   AI API Key (sudah terkonfigurasi di dalam aplikasi)
 
-### Run the App (Jalankan Aplikasi)
-1.  Kloning repositori ini ke komputer lo:
+#### Run the App (Jalankan Aplikasi)
+1. Kloning repositori ini ke komputer Anda:
     ```bash
-    git clone https://github.com/username/libra-shield.git
+    git clone https://github.com/Libra2694/libra-shield.git
     cd libra_shield
     ```
-2.  Unduh semua dependensi pub:
+2. Unduh semua dependensi pub:
     ```bash
     flutter pub get
     ```
-3.  Hubungkan HP Android lo dalam mode debugging (USB Debugging aktif), lalu jalankan:
+3. Hubungkan HP Android dalam mode debugging (USB Debugging aktif), lalu jalankan:
     ```bash
     flutter run
     ```
@@ -101,6 +111,6 @@ graph TD
 ## 🛡️ License & Developed By
 
 *   **Developer:** Libra Tech Team
-*   **License:** Private Portfolio - Free for personal learning & modifications.
+*   **License:** [MIT License](LICENSE) - Bebas digunakan, dimodifikasi, dan didistribusikan.
 
 *Aplikasi ini dirancang demi keamanan data lokal tingkat tinggi. Semua data pribadi lo tetap berada di tangan lo sendiri.*
