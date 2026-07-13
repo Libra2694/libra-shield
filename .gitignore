@@ -1,0 +1,6 @@
+# Ignore local APK binaries
+*.apk
+
+# Ignore system files
+.DS_Store
+Thumbs.db
