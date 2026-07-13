@@ -42,7 +42,7 @@
 
 | Dashboard | Financial Vault | Strict Pomodoro | Meal Planner |
 | :---: | :---: | :---: | :---: |
-| ![Dashboard](assets/screenshots/dashboard.png) | ![Vault](assets/screenshots/vault.png) | ![Pomodoro](assets/screenshots/pomodoro.png) | ![Meal Planner](assets/screenshots/meals.png) |
+| ![Dashboard](assets/screenshots/dashboard.jpeg) | ![Vault](assets/screenshots/vault.jpeg) | ![Pomodoro](assets/screenshots/pomodoro.jpeg) | ![Meal Planner](assets/screenshots/meal.jpeg) |
 
 ---
 
