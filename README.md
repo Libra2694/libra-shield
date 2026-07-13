@@ -84,33 +84,9 @@ Bagi pengguna umum yang ingin langsung mencoba aplikasi tanpa perlu mengompilasi
 
 ---
 
-### 💻 Development Setup (Build dari Kode Sumber)
-Bagi developer yang ingin berkontribusi, memodifikasi, atau menjalankan aplikasi dalam mode debugging:
-
-#### Prerequisites (Prasyarat)
-*   Flutter SDK (^3.11.5)
-*   Android SDK & JDK 17
-
-#### Run the App (Jalankan Aplikasi)
-1. Kloning repositori ini ke komputer Anda:
-    ```bash
-    git clone https://github.com/Libra2694/libra-shield.git
-    cd libra_shield
-    ```
-2. Unduh semua dependensi pub:
-    ```bash
-    flutter pub get
-    ```
-3. Hubungkan HP Android dalam mode debugging (USB Debugging aktif), lalu jalankan:
-    ```bash
-    flutter run
-    ```
-
----
-
 ## 🛡️ License & Developed By
 
 *   **Developer:** Libra Tech Team
-*   **License:** [MIT License](LICENSE) - Bebas digunakan, dimodifikasi, dan didistribusikan.
+*   **License:** [MIT License](LICENSE) - Proyek ini dilisensikan di bawah Lisensi MIT.
 
 *Aplikasi ini dirancang demi keamanan data lokal tingkat tinggi. Semua data pribadi lo tetap berada di tangan lo sendiri.*
